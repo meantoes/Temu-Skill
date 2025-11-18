@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:id="@+id/mainScroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:scrollbars="vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottomMenu">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/upContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="24dp"
+                android:layout_marginTop="24dp">
+
+                <ImageButton
+                    android:id="@+id/profileBtn"
+                    android:layout_width="47dp"
+                    android:layout_height="47dp"
+                    android:background="@android:color/transparent"
+                    android:src="@drawable/profile" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1" />
+
+                <ImageButton
+                    android:id="@+id/notifBtn"
+                    android:layout_width="34dp"
+                    android:layout_height="34dp"
+                    android:background="@android:color/transparent"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/notifikasi" />
+            </LinearLayout>
+
+            <!-- Greetings -->
+            <LinearLayout
+                android:id="@+id/linearLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:orientation="vertical"
+                android:paddingHorizontal="24dp">
+
+                <TextView
+                    android:id="@+id/sapaan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_regular"
+                    android:text="Hello, Franz Herman!"
+                    android:textColor="@color/black"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/introHomepage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_bold"
+                    android:text="Temukan penyedia jasa terpercaya di sekitarmu "
+                    android:textColor="@color/black"
+                    android:textSize="23sp" />
+            </LinearLayout>
+
+            <!-- Search bar -->
+            <EditText
+                android:id="@+id/searchInput"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginTop="25dp"
+                android:background="@drawable/bg_search"
+                android:drawableStart="@drawable/search_icon"
+                android:drawablePadding="8dp"
+                android:hint="Cari"
+                android:fontFamily="@font/poppins_regular"
+                android:inputType="text"
+                android:paddingHorizontal="24dp"
+                android:textColor="#000000"
+                android:textColorHint="#888888" />
+
+            <!-- Populer section -->
+            <HorizontalScrollView
+                android:id="@+id/populerSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:overScrollMode="always"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="16dp">
+
+                    <FrameLayout
+                        android:layout_width="340dp"
+                        android:layout_height="186dp"
+                        android:background="@drawable/populer1" />
+
+                    <FrameLayout
+                        android:layout_width="340dp"
+                        android:layout_height="186dp"
+                        android:background="@drawable/populer2" />
+
+                    <FrameLayout
+                        android:layout_width="340dp"
+                        android:layout_height="186dp"
+                        android:background="@drawable/populer3" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- Filter section -->
+            <TextView
+                android:id="@+id/jasaTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins_bold"
+                android:gravity="start"
+                android:text="Jasa Kami"
+                android:layout_marginTop="25dp"
+                android:paddingHorizontal="25dp"
+                android:textSize="23sp"
+                android:textColor="@color/black" />
+
+            <HorizontalScrollView
+                android:id="@+id/filters"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none"
+                android:paddingHorizontal="25dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <FrameLayout
+                        android:id="@+id/semuaTag"
+                        android:layout_width="95dp"
+                        android:layout_height="38dp"
+                        android:layout_marginRight="10dp"
+                        android:background="@drawable/semua_tag" />
+
+                    <FrameLayout
+                        android:id="@+id/servisTag"
+                        android:layout_width="158dp"
+                        android:layout_height="38dp"
+                        android:layout_marginRight="10dp"
+                        android:background="@drawable/servis_tag" />
+
+                    <FrameLayout
+                        android:id="@+id/kriyaTag"
+                        android:layout_width="185dp"
+                        android:layout_height="38dp"
+                        android:layout_marginRight="10dp"
+                        android:background="@drawable/kriya_tag" />
+
+                    <FrameLayout
+                        android:id="@+id/makananTag"
+                        android:layout_width="110dp"
+                        android:layout_height="38dp"
+                        android:layout_marginRight="10dp"
+                        android:background="@drawable/makanan_tag" />
+
+                    <FrameLayout
+                        android:id="@+id/kebersihanTag"
+                        android:layout_width="226dp"
+                        android:layout_height="38dp"
+                        android:layout_marginRight="10dp"
+                        android:background="@drawable/kebersihan_tag" />
+
+                    <FrameLayout
+                        android:id="@+id/perkebunanTag"
+                        android:layout_width="274dp"
+                        android:layout_height="38dp"
+                        android:layout_marginRight="10dp"
+                        android:background="@drawable/perkebunan_tag" />
+
+                    <FrameLayout
+                        android:id="@+id/pendidikanTag"
+                        android:layout_width="196dp"
+                        android:layout_height="38dp"
+                        android:background="@drawable/pendidikan_tag" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <GridLayout
+                android:id="@+id/jasaGrid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:orientation="horizontal"
+                android:paddingHorizontal="25dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintTop_toBottomOf="@id/filters"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Menu (fixed) -->
+    <LinearLayout
+        android:id="@+id/bottomMenu"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="#FFFFFF"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingHorizontal="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:elevation="8dp">
+
+        <ImageButton
+            android:id="@+id/homeBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:src="@drawable/beranda_menu"
+            android:contentDescription="Home" />
+
+        <ImageButton
+            android:id="@+id/pesananBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:src="@drawable/pesanan_menu"
+            android:contentDescription="Pesanan" />
+
+        <ImageButton
+            android:id="@+id/chatBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:src="@drawable/chat_menu"
+            android:contentDescription="Chat" />
+
+
+        <ImageButton
+            android:id="@+id/akunBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:src="@drawable/akun_menu"
+            android:contentDescription="Akun" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

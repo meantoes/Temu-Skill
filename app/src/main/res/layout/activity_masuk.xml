@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#111D5E">
+
+    <LinearLayout
+        android:id="@+id/containerMasuk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="@drawable/bg_container"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/titleMasuk"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Halo, Selamat Datang di TemuSkill"
+            android:textSize="30sp"
+            android:textColor="@android:color/black"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="start"/>
+
+        <TextView
+            android:id="@+id/descMasuk"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Temukan jasa terbaik di sekitarmu atau jadilah talenta yang dikenal banyak orang. Setiap orang punya skill yang bisa diberdayakan."
+            android:textSize="12sp"
+            android:textColor="#484848"
+            android:fontFamily="@font/poppins_regular"
+            android:layout_marginTop="8dp"
+            android:gravity="start"/>
+
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginTop="32dp">
+
+            <ImageButton
+                android:id="@+id/btnMasuk"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:src="@drawable/masuk_button"
+                android:background="@android:color/transparent"/>
+
+            <ImageButton
+                android:id="@+id/btnDaftar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/daftar_button"
+                android:background="@android:color/transparent"/>
+        </FrameLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
